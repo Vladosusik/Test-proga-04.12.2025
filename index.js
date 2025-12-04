@@ -1,6 +1,5 @@
-/*1
-Реализуйте функцию concatenateStrings, которая принимает две строки в качестве аргументов, возвращает результат 
-их конкатенации и удаляет все пробелы.*/
+//git 1
+
 
 const concatenateStrings = (str1, str2) => {
 
@@ -9,34 +8,25 @@ const concatenateStrings = (str1, str2) => {
     return result;
 }
 
-//2 Реализуйте функцию getStringLength, которая принимает строку в качестве аргумента и возвращает ее длину.
+//2
 
 const getStringLength = (str) => {
     return str.length;
 }
 
-/*3
-Реализуйте функцию getStringFromTemplate, которая принимает параметры firstName и lastName 
-и возвращает результат подстановки этих значений в строку-шаблон 'Hello, firstName  lastName!'.
-Важно: используйте интерполяцию (шаблонные строки) для формирования результата, а не операцию конкатенации.
-*/
+//3
+
 
 const getStringFromTemplate = (firstName, lastName) => {
     return `Hello, ${firstName} ${lastName}!`;
 }
-/*4
-Реализуйте функцию getChar, которая принимает строку и порядковый номер символа в строке 
-и возвращает символ, соответствующий этому порядковому номеру.
-*/
+//4
+
 const getChar = (str, index) => {
     return str[index - 1];
 }
-/*5
-Реализуйте функцию removeFirstOccurrences, которая удаляет первое вхождение подстроки  внутри строки.
-'To be or not to be', 'not'  => 'To be or  to be'
-'I like legends', 'end' => 'I like legs',
-'ABABAB','BA' => 'ABAB'
-*/
+//5
+
 const removeFirstOccurrences = (str, subStr) => {
     const index = str.indexOf(subStr);
     if (index === -1) {
@@ -44,10 +34,8 @@ const removeFirstOccurrences = (str, subStr) => {
     }
     return str.slice(0, index) + str.slice(index + subStr.length);
 }
-/*6
-Реализуйте функцию getRectangleString, которая  возвращает строковое представление прямоугольника 
-с заданной шириной и высотой, используя символы '*'.
-*/
+//6
+
 const getRectangleString = (width, height) => {
     let result = '';
     for (let i = 0; i < height; i++) {
